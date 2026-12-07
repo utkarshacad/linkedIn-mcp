@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+# Never commit a signed-in browser profile or usage log (they hold your LinkedIn session)
+.linkedin-mcp/
+browser-profile/
+usage.json
+.env
