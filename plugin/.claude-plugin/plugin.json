@@ -1,0 +1,6 @@
+{
+  "name": "linkedin-personal",
+  "version": "0.1.0",
+  "description": "Live, read-only access to your own LinkedIn account (profile, posts, connections, messages, notifications, jobs, analytics) through a local signed-in browser session.",
+  "author": { "name": "Utkarsh" }
+}

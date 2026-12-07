@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "linkedin": {
+      "command": "C:\\Users\\utkar\\Desktop\\LinkedIn MCP\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\utkar\\Desktop\\LinkedIn MCP\\run_server.py"],
+      "env": { "PYTHONIOENCODING": "utf-8" }
+    }
+  }
+}
